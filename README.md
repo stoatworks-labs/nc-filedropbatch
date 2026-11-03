@@ -27,6 +27,8 @@ If you want, it can also:
 - keep track of every session in a persistent Sessions list, where you can edit its details, close its link early, or remove it. See [Managing sessions](#managing-sessions) below.
 - build a show straight in the browser instead of preparing a CSV, or link a Google Sheet and keep it live-synced, where removing a row from the sheet automatically closes its session. See [Building a show without a CSV](#building-a-show-without-a-csv) below.
 
+The [project page](https://stoatworks-labs.com/software/nc-filedropbatch/) has the downloads and the [user guide](https://stoatworks-labs.com/software/nc-filedropbatch/guide/).
+
 <!-- downloads:start -->
 
 ## Download
